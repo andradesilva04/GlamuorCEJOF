@@ -1,0 +1,24 @@
+header{
+    color: rgb;
+    border-bottom:solid 2px rgb(rgb(255, 0, 247), rgb(202, 17, 141), rgb(246, 246, 250));
+    padding: 20px;
+    font-size: 32px;
+}
+
+body{
+    color:aqua;
+    background:blueviolet;
+    font-family: "Chakra Petch", sans-serif;
+    margin: 20px;
+}
+
+section{
+    background: rgb(246, 246, 250);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display:flex;
+    justify-content: center;
+}
+.chamada-texto{
+    margin-right: 5%;
+}
